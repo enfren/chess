@@ -4,7 +4,7 @@ A professional-grade chess game built with **zero dependencies** (HTML5 + CSS3 +
 
 ## Live Demo
 
-[▶ Play it here](https://your-username.github.io/chess-vanilla/)
+[▶ Play it here](https://enfren.github.io/chess/)
 
 ![Chess board screenshot](docs/screenshot.png)
 
