@@ -6,7 +6,7 @@ A professional-grade chess game built with **zero dependencies** (HTML5 + CSS3 +
 
 [▶ Play it here](https://enfren.github.io/chess/)
 
-![Chess board screenshot](docs/screenshot.png)
+![Chess board screenshot](docs/screenshots/chess-v1.png)
 
 ## Roadmap
 
@@ -21,3 +21,16 @@ A professional-grade chess game built with **zero dependencies** (HTML5 + CSS3 +
 
 Open `index.html` in any modern browser. No server needed.
  
+```
+open index.html        # macOS
+xdg-open index.html    # Linux
+start index.html       # Windows 
+```
+
+## Architecture Decisions
+
+See [docs/adr/](docs/adr/) for the full decision log.
+
+## Piece SVG Attribution
+
+Piece artwork: **Cburnett** (Colin M.L. Burnett), [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces), licensed **GPLv2+ / GFDL**.
